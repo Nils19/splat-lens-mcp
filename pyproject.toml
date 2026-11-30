@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "splat-lens-mcp"
+version = "0.1.0"
+description = "Local-first FastMCP server giving coding agents dual-channel spatial perception (exact 3D geometry + multi-view contact sheets + MuJoCo plausibility + inline WebGL Gaussian Splat viewer) over 3DGS .ply scenes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nils Collins" }]
+keywords = [
+  "mcp",
+  "model-context-protocol",
+  "mcp-apps",
+  "3d-gaussian-splatting",
+  "3dgs",
+  "point-cloud",
+  "mujoco",
+  "webgl",
+  "spatial-ai",
+  "fastmcp",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Multimedia :: Graphics :: 3D Modeling",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "fastmcp>=3.0.0",
+  "numpy>=1.26.0",
+  "plyfile>=1.0.3",
+  "Pillow>=10.0.0",
+  "matplotlib>=3.8.0",
+  "scipy>=1.11.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Nils19/splat-lens-mcp"
+Repository = "https://github.com/Nils19/splat-lens-mcp"
+Issues = "https://github.com/Nils19/splat-lens-mcp/issues"
+
+[project.optional-dependencies]
+mujoco = ["mujoco>=3.1.0"]
+dev = ["pytest>=8.0.0", "pytest-asyncio>=0.23.0"]
+
+[project.scripts]
+splat-lens-mcp = "splat_lens_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/splat_lens_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

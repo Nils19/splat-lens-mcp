@@ -1,0 +1,17 @@
+<mujoco model="splat_lens_demo_tabletop">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <worldbody>
+    <geom name="floor" type="plane" size="2.5 2.5 0.05" pos="0 0 0"/>
+    <body name="table" pos="0 0 0.70">
+      <geom name="table_top" type="box" size="0.45 0.30 0.02"/>
+    </body>
+    <body name="cyan_mug" pos="-0.18 0.02 0.795">
+      <freejoint name="cyan_mug_free"/>
+      <geom name="cyan_mug_geom" type="cylinder" size="0.055 0.075" mass="0.30"/>
+    </body>
+    <body name="floating_block" pos="0.18 -0.04 0.81">
+      <freejoint name="floating_block_free"/>
+      <geom name="floating_block_geom" type="box" size="0.07 0.06 0.05" mass="0.40"/>
+    </body>
+  </worldbody>
+</mujoco>

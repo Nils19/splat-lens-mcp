@@ -1,0 +1,14 @@
+{
+  "name": "splat-lens-mcp",
+  "version": "0.1.0",
+  "mcpServers": {
+    "splat-lens": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "${extensionPath}",
+        "splat-lens-mcp"
+      ]
+    }
+  }
+}
