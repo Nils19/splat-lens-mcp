@@ -10,6 +10,7 @@ A local-first, `uvx`-compatible [FastMCP](https://github.com/jlowin/fastmcp) ser
 
 <!-- Replace with your 12-second GIF or MP4 capture before launch -->
 <!-- ![Splat Lens MCP Demo](docs/demo.gif) -->
+<img width="667" height="1277" alt="Screenshot_20261130_173913" src="https://github.com/user-attachments/assets/7ecaf7de-82ee-4bcd-a6ba-5f050b75a3e2" />
 
 ## 10-Second Demo (No `.ply` Needed)
 
