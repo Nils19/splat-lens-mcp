@@ -7,10 +7,12 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
 A local-first, `uvx`-compatible [FastMCP](https://github.com/jlowin/fastmcp) server giving coding agents **dual-channel spatial perception** over 3D Gaussian Splatting (`.ply`) scenes, point clouds (`.npz`/`.npy`), and MuJoCo rigid-body states — plus an inline interactive **WebGL radial-Gaussian viewer** (`ui://splat-lens/viewer.html`) built on the [MCP Apps](https://github.com/modelcontextprotocol/ext-apps) extension.
+<img width="984" height="933" alt="Screenshot_20261130_174532" src="https://github.com/user-attachments/assets/8b9f74da-4fe8-4d29-95c9-9b40cac020fa" />
 
 <!-- Replace with your 12-second GIF or MP4 capture before launch -->
 <!-- ![Splat Lens MCP Demo](docs/demo.gif) -->
-<img width="667" height="1277" alt="Screenshot_20261130_173913" src="https://github.com/user-attachments/assets/7ecaf7de-82ee-4bcd-a6ba-5f050b75a3e2" />
+<img width="807" height="401" alt="Screenshot_20261130_174718" src="https://github.com/user-attachments/assets/852dab55-2fa3-415d-969b-4123a4f9ce3c" />
+
 
 ## 10-Second Demo (No `.ply` Needed)
 
